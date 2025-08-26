@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Validation in JS</title>
+  </head>
+  <body>
+    <h1>Validation in JS</h1>
+    <div class="form">
+      <form id="myForm">
+        <fieldset>
+          <legend>Contact form</legend>
+          <div class="name">
+            <label for="name">Username</label>
+            <input type="text" required />
+          </div>
+          <br />
+          <div class="pass">
+            <label for="password">Password</label>
+            <input type="password" id="pass" required />
+          </div>
+          <p id="res"></p>
+          <br />
+          <input type="submit" />
+        </fieldset>
+      </form>
+      <div class="formAPI">
+        <p>enter a number</p>
+        <input type="number" id="inp" min="1000" max="10000" />
+        <button onclick="myFunct()">OK</button>
+        <p>
+          If the number is less than 1000 and greater than 10000 an error
+          message be visible
+        </p>
+        <p id="result"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
